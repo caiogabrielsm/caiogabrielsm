@@ -4,15 +4,15 @@ Trabalho com inteligência artificial aplicada, principalmente em saúde e visã
 
 ## Projetos em destaque
 
-- **PantherFlow:** plataforma de análise genômica que roda localmente e protege dados sensíveis, com Python e FastAPI. O código é privado.
+- **PantherFlow:** plataforma de análise genômica que roda localmente e protege dados sensíveis, desenvolvida com apoio de ferramentas de IA. O código é privado.
 - **[Pipeline de RNA-seq](https://github.com/caiogabrielsm/pipeline_rnaseq):** processamento de dados de sequenciamento, da leitura bruta à análise estatística.
 
 ## Ferramentas
 
-Python, FastAPI, Linux, Git, Ultralytics YOLO, ONNX, pandas e R.
+Python, Linux, Git, Ultralytics YOLO, ONNX, pandas e R.
 
 ## Agora
 
-Estudando LLMs, RAG e PyTorch.
+Estudando FastAPI, com Docker, LLMs e RAG na sequência.
 
 [LinkedIn](https://www.linkedin.com/in/caio-gabriel-da-silva-marques)
